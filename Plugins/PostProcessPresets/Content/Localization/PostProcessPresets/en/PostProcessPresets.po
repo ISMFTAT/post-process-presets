@@ -1,0 +1,337 @@
+﻿# PostProcessPresets English translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: PostProcessPresets\n"
+"POT-Creation-Date: 2026-12-03 22:42\n"
+"PO-Revision-Date: 2026-12-03 22:42\n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Key:	PresetName
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(102)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(102)
+msgctxt "PostProcessPresets,PresetName"
+msgid "Preset name"
+msgstr "Preset name"
+
+#. Key:	SavePreset
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(106)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(106)
+msgctxt "PostProcessPresets,SavePreset"
+msgid "Save preset"
+msgstr "Save preset"
+
+#. Key:	LocalLibrary
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(113)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(113)
+msgctxt "PostProcessPresets,LocalLibrary"
+msgid "My presets on this computer"
+msgstr "My presets on this computer"
+
+#. Key:	Refresh
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(126)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(126)
+msgctxt "PostProcessPresets,Refresh"
+msgid "Refresh"
+msgstr "Refresh"
+
+#. Key:	Rename
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(131)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(131)
+msgctxt "PostProcessPresets,Rename"
+msgid "Rename"
+msgstr "Rename"
+
+#. Key:	ConfirmRename
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(154)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(154)
+msgctxt "PostProcessPresets,ConfirmRename"
+msgid "Confirm"
+msgstr "Confirm"
+
+#. Key:	CancelRename
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(159)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(159)
+msgctxt "PostProcessPresets,CancelRename"
+msgid "Cancel"
+msgstr "Cancel"
+
+#. Key:	Preview
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(168)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(168)
+msgctxt "PostProcessPresets,Preview"
+msgid "Preview"
+msgstr "Preview"
+
+#. Key:	StopPreview
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(174)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(174)
+msgctxt "PostProcessPresets,StopPreview"
+msgid "Stop preview"
+msgstr "Stop preview"
+
+#. Key:	Apply
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(180)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(180)
+msgctxt "PostProcessPresets,Apply"
+msgid "Apply to volume"
+msgstr "Apply to volume"
+
+#. Key:	Copy
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(193)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(193)
+msgctxt "PostProcessPresets,Copy"
+msgid "Copy preset"
+msgstr "Copy preset"
+
+#. Key:	Paste
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(198)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(198)
+msgctxt "PostProcessPresets,Paste"
+msgid "Add from clipboard"
+msgstr "Add from clipboard"
+
+#. Key:	Remove
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(203)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(203)
+msgctxt "PostProcessPresets,Remove"
+msgid "Remove"
+msgstr "Remove"
+
+#. Key:	Choose
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(272)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(272)
+msgctxt "PostProcessPresets,Choose"
+msgid "Choose a preset"
+msgstr "Choose a preset"
+
+#. Key:	EmptyList
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(272)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(272)
+msgctxt "PostProcessPresets,EmptyList"
+msgid "No saved presets"
+msgstr "No saved presets"
+
+#. Key:	DuplicateName
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(275)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(275)
+msgctxt "PostProcessPresets,DuplicateName"
+msgid "{0} ({1})"
+msgstr "{0} ({1})"
+
+#. Key:	Dependencies
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(309)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(309)
+msgctxt "PostProcessPresets,Dependencies"
+msgid "Required assets (shared separately):\n{0}"
+msgstr "Required assets (shared separately):\n{0}"
+
+#. Key:	AlreadyInLibrary
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(350)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(350)
+msgctxt "PostProcessPresets,AlreadyInLibrary"
+msgid "An identical preset already exists in your library. Selected {0}."
+msgstr "An identical preset already exists in your library. Selected {0}."
+
+#. Key:	Saved
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(364)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(364)
+msgctxt "PostProcessPresets,Saved"
+msgid "Saved {0} to your local library."
+msgstr "Saved {0} to your local library."
+
+#. Key:	Copied
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(377)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(377)
+msgctxt "PostProcessPresets,Copied"
+msgid "Preset copied to the clipboard."
+msgstr "Preset copied to the clipboard."
+
+#. Key:	Renamed
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(404)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(404)
+msgctxt "PostProcessPresets,Renamed"
+msgid "Renamed to {0}."
+msgstr "Renamed to {0}."
+
+#. Key:	Imported
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(413)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(413)
+msgctxt "PostProcessPresets,Imported"
+msgid "Added {0} to your local library."
+msgstr "Added {0} to your local library."
+
+#. Key:	ConfirmRemove
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(421)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(421)
+msgctxt "PostProcessPresets,ConfirmRemove"
+msgid "Remove {0} from this computer's preset library?"
+msgstr "Remove {0} from this computer's preset library?"
+
+#. Key:	Unavailable
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(447)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(447)
+msgctxt "PostProcessPresets,Unavailable"
+msgid "This volume is not registered in the editor world."
+msgstr "This volume is not registered in the editor world."
+
+#. Key:	Previewing
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(450)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(450)
+msgctxt "PostProcessPresets,Previewing"
+msgid "Previewing in the selected volume. Apply to keep these settings."
+msgstr "Previewing in the selected volume. Apply to keep these settings."
+
+#. Key:	ApplyTransaction
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(458)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(458)
+msgctxt "PostProcessPresets,ApplyTransaction"
+msgid "Apply Post Process Preset"
+msgstr "Apply Post Process Preset"
+
+#. Key:	Applied
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(465)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(465)
+msgctxt "PostProcessPresets,Applied"
+msgid "Applied to the selected volume."
+msgstr "Applied to the selected volume."
+
+#. Key:	Missing
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(469)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(469)
+msgctxt "PostProcessPresets,Missing"
+msgid "{0}\nUnavailable assets (not applied):\n{1}"
+msgstr "{0}\nUnavailable assets (not applied):\n{1}"
+
+#. Key:	Unknown
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(474)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(474)
+msgctxt "PostProcessPresets,Unknown"
+msgid "{0}\nUnsupported settings (not applied):\n{1}"
+msgstr "{0}\nUnsupported settings (not applied):\n{1}"
+
+#. Key:	PanelTitle
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(490)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(490)
+msgctxt "PostProcessPresets,PanelTitle"
+msgid "Post Process Presets"
+msgstr "Post Process Presets"
+
+#. Key:	OpenHint
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(524)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(524)
+msgctxt "PostProcessPresets,OpenHint"
+msgid "Save, preview and share presets for Post Process Volumes."
+msgstr "Save, preview and share presets for Post Process Volumes."
+
+#. Key:	Target
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(92)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(92)
+msgctxt "PostProcessPresets,Target"
+msgid "Selected volume: {0}"
+msgstr "Selected volume: {0}"
+
+#. Key:	SelectVolume
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(93)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PostProcessPresetsModule.cpp(93)
+msgctxt "PostProcessPresets,SelectVolume"
+msgid "Select one Post Process Volume in the level."
+msgstr "Select one Post Process Volume in the level."
+
+#. Key:	InvalidSettings
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(387)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(387)
+msgctxt "PostProcessPresetsCodec,InvalidSettings"
+msgid "The preset has no readable post-process settings."
+msgstr "The preset has no readable post-process settings."
+
+#. Key:	CannotSaveField
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(431)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(431)
+msgctxt "PostProcessPresetsCodec,CannotSaveField"
+msgid "Cannot share {0}. Use a saved asset and finite settings."
+msgstr "Cannot share {0}. Use a saved asset and finite settings."
+
+#. Key:	InvalidName
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(444)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(444)
+msgctxt "PostProcessPresetsCodec,InvalidName"
+msgid "Enter a preset name between 1 and 96 characters."
+msgstr "Enter a preset name between 1 and 96 characters."
+
+#. Key:	InvalidPreset
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(448)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(448)
+msgctxt "PostProcessPresetsCodec,InvalidPreset"
+msgid "This is not a supported post-process preset."
+msgstr "This is not a supported post-process preset."
+
+#. Key:	SizeLimit
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(460)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(460)
+msgctxt "PostProcessPresetsCodec,SizeLimit"
+msgid "The preset exceeds the supported size limit."
+msgstr "The preset exceeds the supported size limit."
+
+#. Key:	InvalidField
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(81)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetCodec.cpp(81)
+msgctxt "PostProcessPresetsCodec,InvalidField"
+msgid "Invalid or unsupported value for {0}."
+msgstr "Invalid or unsupported value for {0}."
+
+#. Key:	Unreadable
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(144)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(144)
+msgctxt "PostProcessPresetsLibrary,Unreadable"
+msgid "Some presets could not be read ({0})."
+msgstr "Some presets could not be read ({0})."
+
+#. Key:	InvalidEntry
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(155)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(155)
+msgctxt "PostProcessPresetsLibrary,InvalidEntry"
+msgid "Select a preset from your library."
+msgstr "Select a preset from your library."
+
+#. Key:	ReadFailed
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(163)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(163)
+msgctxt "PostProcessPresetsLibrary,ReadFailed"
+msgid "Cannot read this preset. Refresh the library and try again."
+msgstr "Cannot read this preset. Refresh the library and try again."
+
+#. Key:	DirectoryFailed
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(200)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(200)
+msgctxt "PostProcessPresetsLibrary,DirectoryFailed"
+msgid "Cannot create the preset library at {0}."
+msgstr "Cannot create the preset library at {0}."
+
+#. Key:	RemoveFailed
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(230)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(230)
+msgctxt "PostProcessPresetsLibrary,RemoveFailed"
+msgid "Cannot remove this preset. Refresh the library and try again."
+msgstr "Cannot remove this preset. Refresh the library and try again."
+
+#. Key:	LibraryBusy
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(29)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(29)
+msgctxt "PostProcessPresetsLibrary,LibraryBusy"
+msgid "The preset library is busy. Try again in a moment."
+msgstr "The preset library is busy. Try again in a moment."
+
+#. Key:	WriteFailed
+#. SourceLocation:	Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(62)
+#: Plugins/PostProcessPresets/Source/PostProcessPresets/Private/PresetLibrary.cpp(62)
+msgctxt "PostProcessPresetsLibrary,WriteFailed"
+msgid "Cannot save the preset in {0}."
+msgstr "Cannot save the preset in {0}."
+

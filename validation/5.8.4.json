@@ -1,0 +1,48 @@
+{
+  "engine": "5.8.4",
+  "platform": "Win64 Development Editor",
+  "renderer": "D3D11",
+  "build_exit": 0,
+  "msvc": "14.44.35230",
+  "sources": {
+    "PostProcessPresets": {
+      "version": "1.2.2",
+      "tree_sha256": "a3204559395d7d34a9034012b13c9e51594645ceb3936f54d90b1c5e558038bd"
+    }
+  },
+  "reports": {
+    "PresetsAuthor": {
+      "exit": 0,
+      "passed": true,
+      "recorded": "2026.12.08-23.35.22",
+      "tests": [
+        {
+          "fullTestPath": "PostProcessPresets.Codec",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        },
+        {
+          "fullTestPath": "PostProcessPresets.EditorWorkflow",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        }
+      ]
+    },
+    "PresetsReader": {
+      "exit": 0,
+      "passed": true,
+      "recorded": "2026.12.08-23.35.42",
+      "tests": [
+        {
+          "fullTestPath": "PostProcessPresets.ReopenLibrary",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        }
+      ]
+    }
+  },
+  "fixture": "Isolated editor project. Automatic asset validation on save disabled. Authoring and reading ran in separate editor processes."
+}

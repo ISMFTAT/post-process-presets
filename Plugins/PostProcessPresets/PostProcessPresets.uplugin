@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Version": 5,
+  "VersionName": "1.2.2",
+  "FriendlyName": "Post Process Presets",
+  "Description": "Save a post process volume's look in a personal library, preview it in other projects, and share it through the clipboard.",
+  "Category": "Editor",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "LocalizationTargets": [
+    { "Name": "PostProcessPresets", "LoadingPolicy": "Editor" }
+  ],
+  "Modules": [
+    { "Name": "PostProcessPresets", "Type": "Editor", "LoadingPhase": "Default" }
+  ]
+}
